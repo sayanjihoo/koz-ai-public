@@ -1,0 +1,5 @@
+model,input_resolution,small_n,positive_n,negative_n,small_mean_dice,small_mean_iou,small_zero_overlap,small_iou_ge_010,small_iou_ge_050,positive_zero_overlap,negative_fp_pixels
+V8-R1,320,52,206,2,0.266743,0.189969,17,27,7,26,144468
+V8-R1,512,52,206,2,0.376582,0.281162,6,35,13,8,281071
+Balance,320,52,206,2,0.300819,0.231178,21,26,11,37,137556
+Balance,512,52,206,2,0.389999,0.300566,9,35,15,15,205731
