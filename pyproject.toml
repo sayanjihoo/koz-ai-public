@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=69"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "kozai-public"
+version = "0.1.0"
+description = "Curated KÖZ AI research snapshot (not for clinical use)"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = ["numpy>=1.26,<3", "scipy>=1.11,<2"]
+
+[project.optional-dependencies]
+architecture = ["torch>=2.6,<3", "torchvision>=0.21,<1"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
